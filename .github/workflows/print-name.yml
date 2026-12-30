@@ -1,12 +1,13 @@
-name: Print-name
+name: print-name
 
 on:
   push:
-    branch:
+    branches:
       - main
 
 jobs:
   print-name:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Hello"
+      - name: Print name
+        run: echo "Hello"

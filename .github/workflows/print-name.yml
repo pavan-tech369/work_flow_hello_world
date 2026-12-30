@@ -1,0 +1,12 @@
+name: Print-name
+
+on:
+  push:
+    branch:
+      - main
+
+jobs:
+  print-name:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello"
